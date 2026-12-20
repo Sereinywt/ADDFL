@@ -1,0 +1,16 @@
+# Use the already-working ADDFL environment when possible; do not reinstall torch blindly.
+# Core packages required by this revision toolkit:
+numpy
+Pillow
+scikit-learn
+torch
+torchvision
+
+# The existing project model module may additionally require:
+einops
+# wavemix (install/use the project's existing local implementation if applicable)
+
+# Optional for reading old project modules only; not used by the new revision pipeline:
+# pyod
+tensorflow
+opencv-python
