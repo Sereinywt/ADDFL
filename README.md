@@ -304,3 +304,22 @@ These baselines are implemented in `eval_dfaulo_and_baselines.py` and can be eva
 
 ## Citation
 If you use this repository in academic work, please cite your ADDFL paper accordingly.
+
+## Revision Updates
+
+The revised version of ADDFL includes the following extensions and additional experiments:
+
+- Extended evaluation on CIFAR-100, resulting in 40 experimental configurations across five datasets.
+- Updated adversarial discrepancy-based data fault localization implementation.
+- Detailed execution-time analysis and stage-wise computational cost breakdown.
+- Additional experiments on the reusability of adversarially extracted outputs.
+- Diagnostic reliability analysis on KMNIST, including model integrity verification, suspiciousness score distributions, and top-ranked sample analysis.
+- Practical applicability evaluation on CIFAR-10N with real-world human annotation noise.
+
+## Reproduction
+
+The `revision/` directory contains the additional experimental scripts, configurations, evaluation results, and visualization materials associated with the revised manuscript.
+
+The original implementation is retained for reference. The updated implementation is provided in `adversarial_phase1_rebuttal_final.py`.
+
+The experimental materials are organized according to the five research questions (RQ1–RQ5) in the revised manuscript.
